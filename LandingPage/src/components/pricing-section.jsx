@@ -69,11 +69,12 @@ export function PricingSection() {
           {pricingTiers.map((tier, index) => (
             <div
               key={index}
-              className={`p-8 bg-background border-2 transition-all duration-300 ${
+              className={`p-8 bg-background border-2 pricing-card animate-scale-up transition-all duration-300 ${
                 tier.featured
                   ? "border-primary scale-105 md:scale-110 shadow-2xl shadow-primary/20"
                   : "border-border hover:border-primary"
               }`}
+              style={{ animationDelay: `${index * 0.15}s` }}
             >
               {tier.featured && (
                 <div className="bg-primary text-primary-foreground text-sm font-bold px-3 py-1 w-fit mb-4 font-mono">
@@ -110,7 +111,7 @@ export function PricingSection() {
               </ul>
 
               <Button
-                className={`w-full font-bold py-6 ${
+                className={`w-full font-bold py-6 transition-all duration-300 hover:scale-105 ${
                   tier.featured
                     ? "bg-primary text-primary-foreground hover:bg-primary/90"
                     : "bg-secondary text-secondary-foreground hover:bg-secondary/90"

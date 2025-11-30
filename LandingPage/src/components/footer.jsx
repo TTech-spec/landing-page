@@ -17,28 +17,28 @@ export function Footer() {
               <Button
                 variant="outline"
                 size="icon"
-                className="border-primary text-primary hover:bg-primary hover:text-primary-foreground bg-transparent"
+                className="border-primary text-primary hover:bg-primary hover:text-primary-foreground bg-transparent flex items-center justify-center"
               >
                 <Facebook className="h-5 w-5" />
               </Button>
               <Button
                 variant="outline"
                 size="icon"
-                className="border-primary text-primary hover:bg-primary hover:text-primary-foreground bg-transparent"
+                className="border-primary text-primary hover:bg-primary hover:text-primary-foreground bg-transparent flex items-center justify-center"
               >
                 <Instagram className="h-5 w-5" />
               </Button>
               <Button
                 variant="outline"
                 size="icon"
-                className="border-primary text-primary hover:bg-primary hover:text-primary-foreground bg-transparent"
+                className="border-primary text-primary hover:bg-primary hover:text-primary-foreground bg-transparent flex items-center justify-center"
               >
                 <Twitter className="h-5 w-5" />
               </Button>
               <Button
                 variant="outline"
                 size="icon"
-                className="border-primary text-primary hover:bg-primary hover:text-primary-foreground bg-transparent"
+                className="border-primary text-primary hover:bg-primary hover:text-primary-foreground bg-transparent flex items-center justify-center"
               >
                 <Youtube className="h-5 w-5" />
               </Button>
