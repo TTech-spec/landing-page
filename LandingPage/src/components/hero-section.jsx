@@ -74,9 +74,9 @@ export function HeroSection() {
       <div className="absolute top-20 right-0 w-96 h-96 bg-primary opacity-20 blur-3xl rounded-full" />
       <div className="absolute bottom-20 left-0 w-96 h-96 bg-primary opacity-20 blur-3xl rounded-full" />
 
-      <div className="relative z-10 container mx-auto px-4 text-center">
+      <div className="relative z-10 container mx-auto px-9 text-center">
         <div className="max-w-5xl mx-auto space-y-8">
-          <h1 className="font-mono text-6xl md:text-8xl lg:text-9xl font-bold tracking-tighter text-balance">
+          <h1 className="font-mono text-6xl md:text-8xl lg:text-9xl font-bold tracking-tighter text-balance mb-8">
             <span className="typewriter typewriter-1 text-foreground">BUILD THE</span>
             <br />
             <span className="typewriter typewriter-2 text-primary">FUTURE</span>
@@ -91,7 +91,7 @@ export function HeroSection() {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-8">
             <Button
               size="lg"
-              className="text-lg px-6 py-4 font-bold bg-primary text-primary-foreground hover:bg-primary/90 group"
+              className="text-lg px-6 py-4 font-bold bg-primary text-primary-foreground hover:bg-primary/90 group flex items-center"
             >
               START FREE TRIAL
               <ChevronRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
